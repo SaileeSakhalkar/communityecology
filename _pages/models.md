@@ -11,7 +11,7 @@ The underlying R functions and sample script are available on [SIS](https://is.c
 
 ### Class 1: Population growth and regulation
 
-1. [May's Equation](https://saileesakhalkar.shinyapps.io/MaysEquation/)
+1. [May's Equation](https://saileesakhalkar.shinyapps.io/mays_equation/)
 
 ### Class 2: Communities as Dynamical Systems
 
